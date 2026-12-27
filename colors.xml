@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="stadium_void">#FF06101D</color>
+    <color name="stadium_topbar">#FF050E1B</color>
+    <color name="broadcast_blue">#FF1B7CFF</color>
+</resources>

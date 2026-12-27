@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">IPL Auction</string>
+    <string name="eyebrow_subtitle">VIRTUAL AUCTION • 2027</string>
+    <string name="app_headline">IPL Auction Simulator</string>
+    <string name="nav_auction">Auction</string>
+    <string name="nav_intel">Intel</string>
+    <string name="nav_teams">Teams</string>
+    <string name="nav_results">Results</string>
+    <string name="action_save">Save</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_reset">Reset Auction</string>
+    <string name="action_sold">SOLD</string>
+    <string name="action_unsold">UNSOLD</string>
+    <string name="action_next_player">NEXT PLAYER</string>
+    <string name="disclaimer_footer">Fan-made virtual simulator • No real-money betting</string>
+    <string name="cd_stadium_banner">Night cricket stadium illuminated for the IPL auction stage</string>
+    <string name="cd_gavel_stage">Auction gavel resting on a sound block</string>
+    <string name="cd_voice_toggle">Toggle auctioneer voice announcements</string>
+    <string name="cd_voice_test">Test auctioneer voice</string>
+    <string name="cd_save_auction">Save current auction progress</string>
+    <string name="cd_continue_auction">Continue saved auction</string>
+    <string name="cd_reset_auction">Reset entire auction</string>
+    <string name="cd_close_sheet">Close</string>
+</resources>
